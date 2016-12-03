@@ -1,0 +1,16 @@
+MAP
+- ID
+- MAP_MATRIX
+	- id_value=X
+	- itemlist=()
+	- interactives
+		- inter_id
+		- value=X
+	- LIGHT_LEVEL
+		- default=X
+		- dif=+/-X (total up to limit)
+- INITS
+- MOB_LIST
+	- monster_object=monster_position[x,y]
+		- id
+			- Monster params
